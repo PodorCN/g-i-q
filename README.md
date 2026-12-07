@@ -4,7 +4,7 @@ Live: [giq.podor.org](https://giq.podor.org/) · Pages alias: [g-i-q.pages.dev](
 
 An evidence-led **U.S. growth–inflation observatory**. Compare attributable institutional commentary with a reproducible hard-data estimate, inspect the evidence behind every point, and keep the frontend unchanged when the research updates.
 
-**Frontend:** React + TypeScript + Vite on Cloudflare Pages. **Backend:** a separate Cloudflare Worker with D1 snapshots and native Workers AI. **Schedule:** daily at 7 a.m. America/New_York, including daylight saving time.
+**Frontend:** React + TypeScript + Vite on Cloudflare Pages. **Backend:** a separate Cloudflare Worker with D1 snapshots and native Workers AI. **Schedule:** daily at 4:30 p.m. America/New_York, after the US equity close, including daylight saving time.
 
 **Maintaining this dashboard:** start with [AGENTS.md](AGENTS.md) and the detailed [AGENT.MD maintenance handbook](AGENT.MD). They record the user-approved range, guidance, interaction and deployment rules for future agents.
 
@@ -56,7 +56,7 @@ Follow [the deployment guide](docs/deployment.md). It covers D1 creation, indepe
 ```text
 Browser → Pages frontend → /api read-only proxy → Worker → D1 snapshots
                                                     ↑
-                                  daily 7 a.m. ET collector
+                                  daily 4:30 p.m. ET collector
                                   BEA / Atlanta Fed / BLS / institutional articles / Fed news
 ```
 

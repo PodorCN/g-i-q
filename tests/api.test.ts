@@ -107,10 +107,24 @@ describe('Public reads and protected mutations', () => {
   });
 });
 describe('Daily New York schedule with daylight saving', () => {
-  it('runs at 12 UTC in winter and 11 UTC in summer', () => {
-    expect(isResearchHour(new Date('2026-11-13T12:00:00Z'))).toBe(true);
-    expect(isResearchHour(new Date('2026-11-13T11:00:00Z'))).toBe(false);
-    expect(isResearchHour(new Date('2026-07-13T11:00:00Z'))).toBe(true);
-    expect(isResearchHour(new Date('2026-07-13T12:00:00Z'))).toBe(false);
+  it('runs after the US close: 21:30 UTC in winter and 20:30 UTC in summer', () => {
+    expect(isResearchHour(new Date('2026-11-13T21:30:00Z'))).toBe(true);
+    expect(isResearchHour(new Date('2026-11-13T20:30:00Z'))).toBe(false);
+    expect(isResearchHour(new Date('2026-07-13T20:30:00Z'))).toBe(true);
+    expect(isResearchHour(new Date('2026-07-13T21:30:00Z'))).toBe(false);
+  });
+  it('never admits the morning trigger or a second run in the same hour', () => {
+    expect(isResearchHour(new Date('2026-11-13T12:00:00Z'))).toBe(false);
+    expect(isResearchHour(new Date('2026-07-13T11:00:00Z'))).toBe(false);
+    expect(isResearchHour(new Date('2026-11-13T21:00:00Z'))).toBe(false);
+    expect(isResearchHour(new Date('2026-11-13T22:30:00Z'))).toBe(false);
+  });
+  it('admits exactly one trigger through the DST changeover days', () => {
+    // 2026-11-01: DST ends, 21:30 UTC is 16:30 EST; 20:30 UTC is 15:30 EST.
+    expect(isResearchHour(new Date('2026-11-01T21:30:00Z'))).toBe(true);
+    expect(isResearchHour(new Date('2026-11-01T20:30:00Z'))).toBe(false);
+    // 2026-03-08: DST starts, 20:30 UTC is 16:30 EDT; 21:30 UTC is 17:30 EDT.
+    expect(isResearchHour(new Date('2026-03-08T20:30:00Z'))).toBe(true);
+    expect(isResearchHour(new Date('2026-03-08T21:30:00Z'))).toBe(false);
   });
 });

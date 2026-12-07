@@ -471,7 +471,7 @@ function Methodology() {
       <section>
         <h2>Dates, freshness & coverage</h2>
         <p>
-          Research refreshes daily at 7 a.m. New York time. Publication dates, observation periods
+          Research refreshes daily at 4:30 p.m. New York time, after the US equity close. Publication dates, observation periods
           and collection dates remain distinct. When collection fails, a recent verified view or
           observation may remain with its original date; source failures stay visible under Sources.
         </p>
@@ -996,7 +996,7 @@ export default function App() {
                     Compare all {houses.length} house views{' '}
                     <ArrowUpRight size={15} aria-hidden="true" />
                   </button>
-                  <span>Daily research · 7 a.m. New York</span>
+                  <span>Daily research · 4:30 p.m. New York</span>
                 </div>
               </>
             )}

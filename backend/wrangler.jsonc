@@ -14,7 +14,7 @@
     },
   ],
   "ai": { "binding": "AI" },
-  "triggers": { "crons": ["0 11 * * *", "0 12 * * *"] },
+  "triggers": { "crons": ["30 20 * * *", "30 21 * * *"] },
   "vars": {
     "AI_ENABLED": "true",
     "AI_MODEL": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",

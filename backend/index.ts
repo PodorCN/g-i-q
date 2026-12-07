@@ -216,13 +216,20 @@ export async function refresh(env: Env, id: string): Promise<void> {
   }
 }
 export function isResearchHour(date: Date): boolean {
-  return (
-    new Intl.DateTimeFormat('en-US', {
-      timeZone: 'America/New_York',
-      hour: 'numeric',
-      hourCycle: 'h23',
-    }).format(date) === '07'
-  );
+  // 16:30 America/New_York, i.e. after the 16:00 US equity close. Two UTC cron
+  // entries cover EST/EDT; only the one landing at New York 16:30 runs.
+  const parts = new Intl.DateTimeFormat('en-US', {
+    timeZone: 'America/New_York',
+    hour: 'numeric',
+    minute: 'numeric',
+    hourCycle: 'h23',
+  })
+    .formatToParts(date)
+    .reduce<Record<string, string>>((all, part) => {
+      all[part.type] = part.value;
+      return all;
+    }, {});
+  return parts.hour === '16' && parts.minute === '30';
 }
 
 export default {

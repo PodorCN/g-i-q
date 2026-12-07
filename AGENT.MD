@@ -36,7 +36,7 @@ Do not depend on `/tmp/giq-*`, a previous browser session, remembered credential
 ```text
 Browser → Cloudflare Pages → read-only /api proxy → Worker → D1 snapshots
                                                     ↑
-                                      daily 07:00 America/New_York
+                                      daily 16:30 America/New_York
                                       sources → extraction → validation
 ```
 
@@ -200,7 +200,7 @@ Do not use `REPLACE`, update old IDs, weaken authentication or print credentials
 
 ### Failures and daily operation
 
-Two cron entries (11:00 and 12:00 UTC) are intentional: the Worker admits only the one corresponding to 07:00 America/New_York. Keep the timezone gate, unique daily ID and database lock. Do not replace this with a fixed UTC hour that breaks daylight saving time.
+Two cron entries (20:30 and 21:30 UTC) are intentional: the Worker admits only the one corresponding to 16:30 America/New_York, i.e. after the 16:00 US equity close. Keep the timezone gate, unique daily ID and database lock. Do not replace this with a fixed UTC hour that breaks daylight saving time.
 
 Unavailable sources can retain recent verified views with original dates and visible warnings. A complete refresh failure retains the previous production snapshot. Old observations must not become fresh merely because the collector ran again. Check freshness limits before deciding a missing house is a frontend bug.
 
