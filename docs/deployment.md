@@ -78,7 +78,7 @@ When both `GIQ_API_URL` and `GIQ_ADMIN_TOKEN` are set, the CLI uploads the snaps
 
 ## Daily operation
 
-The deployed Worker has cron triggers at 11:00 and 12:00 UTC. Only the trigger that corresponds to **07:00 America/New_York** runs; the other is a no-op. A unique daily run ID prevents a duplicate collection. A D1 partial unique index prevents overlapping manual and scheduled runs; locks older than 30 minutes are marked failed before another run is admitted.
+The deployed Worker has cron triggers at 20:30 and 21:30 UTC. Only the trigger that corresponds to **16:30 America/New_York** runs; the other is a no-op. A unique daily run ID prevents a duplicate collection. A D1 partial unique index prevents overlapping manual and scheduled runs; locks older than 30 minutes are marked failed before another run is admitted.
 
 The collector runs while nobody has the page open. It creates a versioned snapshot in D1. The frontend automatically rechecks every five minutes while viewing the latest snapshot; historical views stay fixed. Public API responses cache for 60 seconds with a further 120 seconds of stale-while-revalidate.
 
