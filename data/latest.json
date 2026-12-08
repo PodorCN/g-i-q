@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "as_of": "2026-12-07",
- "generated_at": "2026-12-07T15:06:25+00:00",
+ "as_of": "2026-12-08",
+ "generated_at": "2026-12-08T02:58:35+00:00",
  "params": {
   "trend_growth": 2.0,
   "inflation_target": 2.0,
@@ -220,10 +220,10 @@
     "axis": "inflation",
     "label": "10y breakeven inflation (%)",
     "unit": "%",
-    "value": 2.146,
-    "gap": -0.154,
+    "value": 2.14,
+    "gap": -0.16,
     "weight": 0.5,
-    "observation_date": "2026-12-04",
+    "observation_date": "2026-12-07",
     "series": [
      "T10YIE"
     ],
@@ -238,7 +238,7 @@
     "value": 2.126,
     "gap": -0.174,
     "weight": 0.5,
-    "observation_date": "2026-12-04",
+    "observation_date": "2026-12-07",
     "series": [
      "T5YIFR"
     ],
@@ -266,8 +266,8 @@
    "sd": 0.884
   },
   "inflation": {
-   "mean": 0.993,
-   "sd": 0.657
+   "mean": 0.992,
+   "sd": 0.658
   },
   "plausible_quadrants": [
    "overheating",
@@ -279,8 +279,8 @@
    "short": "Data",
    "x": 0.721,
    "sx": 0.884,
-   "y": 0.993,
-   "sy": 0.657,
+   "y": 0.992,
+   "sy": 0.658,
    "dx": 0.25,
    "dy": 0.61,
    "quadrant": "overheating",
@@ -461,7 +461,7 @@
    "scoring_rationale": "Qualitative growth ('holds relatively steady', watching AI buildout-to-adoption transition from Nov 9/16 Forum) -> +0.3 with sd 0.8. Headline inflation cooling from ~3% while services stay sticky -> +0.6 (sd 0.65).",
    "found_recent": true,
    "method": "manual:web-search-refresh-2026-11-25",
-   "age_days": 14,
+   "age_days": 15,
    "stale": false,
    "weight": 0.8,
    "quadrant": "overheating",
@@ -514,7 +514,7 @@
    "scoring_rationale": "Explicit point forecasts: 2027 GDP 2.4% - 2.0% trend = +0.4 (sd 0.35); core PCE path 3.2% -> 2.4% averages ~2.8% over next 12m -> +0.8 (sd 0.35).",
    "found_recent": true,
    "method": "manual:web-search-refresh-2026-11-25",
-   "age_days": 14,
+   "age_days": 15,
    "stale": false,
    "weight": 1.0,
    "quadrant": "overheating",
@@ -562,7 +562,7 @@
    "scoring_rationale": "Headline PCE path 3.7% -> 2.3% averages ~3.0% (~2.8% core-PCE equivalent as energy fades) -> +0.8 (sd 0.45). Growth at 3.4% today tempered by equity/tech drawdown and AI capex risks -> +0.4 (sd 0.65).",
    "found_recent": true,
    "method": "manual:web-search-refresh-2026-11-25",
-   "age_days": 14,
+   "age_days": 15,
    "stale": false,
    "weight": 0.8,
    "quadrant": "overheating",
@@ -616,7 +616,7 @@
    "scoring_rationale": "2027 GDP 2.3% -> +0.3 (sd widened to 0.55 for explicit AI hard-landing tail risk). Core PCE staying above target at 2.6% by YE-2027 implies ~2.9% average over next 12m -> +0.9. Quantitative metrics via press coverage of Nov 24 BofA Global Research report alongside Nov 23 CIO weekly.",
    "found_recent": true,
    "method": "manual:web-search-refresh-2026-11-25",
-   "age_days": 13,
+   "age_days": 14,
    "stale": false,
    "weight": 0.8,
    "quadrant": "overheating",
@@ -669,7 +669,7 @@
    "scoring_rationale": "2027 GDP ~3.0% blended with near-term transition -> +0.75 (sd 0.55 for AI diffusion timing risk). Core PCE 3.2% -> 2.5% by mid-2027 averages ~2.8% over next 12m -> +0.8.",
    "found_recent": true,
    "method": "manual:web-search-refresh-2026-11-25",
-   "age_days": 18,
+   "age_days": 19,
    "stale": false,
    "weight": 0.8,
    "quadrant": "overheating",
@@ -722,7 +722,7 @@
    "scoring_rationale": "Official FOMC SEP medians: next-4Q GDP ~2.4% -> +0.4 (sd 0.35); Core PCE path 3.4% (2026) -> 2.5% (2027) averages ~2.95% over the next 12m -> +0.95 (sd 0.35).",
    "found_recent": true,
    "method": "manual:web-search-refresh-2026-11-25",
-   "age_days": 19,
+   "age_days": 20,
    "stale": false,
    "weight": 1.0,
    "quadrant": "overheating",
@@ -765,7 +765,7 @@
    "scoring_rationale": "GDP range 2.1–2.3% midpoint 2.2% -> +0.2 (sd 0.5). Inflation sticky above 2% cooling toward mid-2% -> +0.8 (sd 0.5; CIB full table gated).",
    "found_recent": true,
    "method": "manual:web-search-refresh-2026-11-25",
-   "age_days": 19,
+   "age_days": 20,
    "stale": false,
    "weight": 0.8,
    "quadrant": "overheating",
@@ -813,7 +813,7 @@
    "scoring_rationale": "Explicit range 2.5–2.75% GDP midpoint ~2.6% -> +0.6 (sd 0.45). Core PCE 3.2% -> 2.6% averages ~2.85% over next 12m -> +0.85 (sd 0.35).",
    "found_recent": true,
    "method": "manual:web-search-refresh-2026-11-25",
-   "age_days": 21,
+   "age_days": 22,
    "stale": false,
    "weight": 1.0,
    "quadrant": "overheating",
@@ -851,7 +851,7 @@
    "scoring_rationale": "Qualitative commentary. Positive headline growth tempered by trade drag and labor cooling risk -> +0.25 (sd 0.75, includes stagflation tail). Sticky core inflation pressures -> +0.85 (sd 0.65).",
    "found_recent": true,
    "method": "manual:web-search-refresh-2026-11-25",
-   "age_days": 24,
+   "age_days": 25,
    "stale": false,
    "weight": 0.8,
    "quadrant": "overheating",
@@ -902,7 +902,7 @@
    "scoring_rationale": "Growth 2.5% - 2.0 trend = +0.5 (explicit). No core PCE number; 'normalizing' from ~3.1% core PCE implies ~2.7% average over 12m -> +0.7 with qualitative sd 0.6.",
    "found_recent": true,
    "method": "manual:web-search-refresh-2026-11-25",
-   "age_days": 32,
+   "age_days": 33,
    "stale": false,
    "weight": 0.8,
    "quadrant": "overheating",
@@ -970,7 +970,7 @@
    "scoring_rationale": "Next-4-quarter growth ~2.15% -> +0.15; core PCE averaging ~2.85% over the horizon -> +0.85. Point forecasts (sd 0.3) widened on growth for the 25% recession tail.",
    "found_recent": true,
    "method": "manual:web-search-refresh-2026-11-25",
-   "age_days": 35,
+   "age_days": 36,
    "stale": false,
    "weight": 1.0,
    "quadrant": "overheating",
@@ -1017,7 +1017,7 @@
    "scoring_rationale": "Qualitative. Resilient growth -> +0.4; 'moderating toward target' -> +0.6. sd widened (+0.2) because the piece stresses fat tails.",
    "found_recent": true,
    "method": "manual:web-search-refresh-2026-11-25",
-   "age_days": 62,
+   "age_days": 63,
    "stale": true,
    "weight": 0.28,
    "quadrant": "overheating",
@@ -1044,8 +1044,8 @@
   "model": {
    "x": 0.721,
    "sx": 0.884,
-   "y": 0.993,
-   "sy": 0.657,
+   "y": 0.992,
+   "sy": 0.658,
    "plausible_quadrants": [
     "overheating",
     "stagflation"
@@ -1060,8 +1060,8 @@
   "blended": {
    "x": 0.521,
    "sx": 0.735,
-   "y": 0.882,
-   "sy": 0.57,
+   "y": 0.881,
+   "sy": 0.571,
    "plausible_quadrants": [
     "overheating",
     "stagflation"
@@ -1158,7 +1158,7 @@
    "Growth spread (fresh views): U.S. Bank (+0.15pp) vs Vanguard (+0.75pp).",
    "Inflation spread (fresh views): BlackRock Investment Institute (+0.60pp) vs Federal Reserve (FOMC / SEP) (+0.95pp).",
    "Downside growth / stagflation tail risk flagged by: BLK, BofA, SCHW, USB.",
-   "Realized vs expectations: core PCE/CPI run >+1.2pp above target, yet market breakevens remain anchored (10y breakeven inflation 2.15%, 5y5y forward breakeven 2.13%)."
+   "Realized vs expectations: core PCE/CPI run >+1.2pp above target, yet market breakevens remain anchored (10y breakeven inflation 2.14%, 5y5y forward breakeven 2.13%)."
   ],
   "watch_list": [
    "Stale views (>60d, down-weighted to 35%): PIMCO (2026-10-06).",
