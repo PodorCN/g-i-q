@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "as_of": "2026-12-08",
- "generated_at": "2026-12-08T02:58:35+00:00",
+ "as_of": "2026-12-11",
+ "generated_at": "2026-12-11T06:36:29+00:00",
  "params": {
   "trend_growth": 2.0,
   "inflation_target": 2.0,
@@ -24,15 +24,15 @@
     "axis": "growth",
     "label": "Atlanta Fed GDPNow (current qtr, % saar)",
     "unit": "%",
-    "value": 3.104,
-    "gap": 1.104,
+    "value": 1.508,
+    "gap": -0.492,
     "weight": 1.5,
     "observation_date": "2026-10-01",
     "series": [
      "GDPNOW"
     ],
     "note": "Nowcast of current-quarter real GDP; gap = value - trend.",
-    "supports": "above_trend"
+    "supports": "below_trend"
    },
    {
     "id": "gdp",
@@ -114,10 +114,10 @@
     "axis": "growth",
     "label": "Initial claims, 4wk avg vs 52wk avg (%)",
     "unit": "%",
-    "value": -6.679,
-    "gap": 0.668,
+    "value": -7.402,
+    "gap": 0.74,
     "weight": 0.5,
-    "observation_date": "2026-11-28",
+    "observation_date": "2026-12-05",
     "series": [
      "ICSA"
     ],
@@ -129,10 +129,10 @@
     "axis": "growth",
     "label": "Real retail sales, 3m annualized (%)",
     "unit": "%",
-    "value": 4.692,
-    "gap": 1.346,
+    "value": 6.695,
+    "gap": 2.347,
     "weight": 0.5,
-    "observation_date": "2026-10-01",
+    "observation_date": "2026-11-01",
     "series": [
      "RSAFS",
      "CPIAUCSL"
@@ -145,10 +145,10 @@
     "axis": "growth",
     "label": "Chicago Fed NFCI (financial conditions)",
     "unit": "idx",
-    "value": -0.427,
-    "gap": 0.427,
+    "value": -0.426,
+    "gap": 0.426,
     "weight": 0.5,
-    "observation_date": "2026-11-27",
+    "observation_date": "2026-12-04",
     "series": [
      "NFCI"
     ],
@@ -190,10 +190,10 @@
     "axis": "inflation",
     "label": "Core CPI, 3m annualized (%)",
     "unit": "%",
-    "value": 3.746,
-    "gap": 1.346,
+    "value": 3.56,
+    "gap": 1.16,
     "weight": 1.0,
-    "observation_date": "2026-10-01",
+    "observation_date": "2026-11-01",
     "series": [
      "CPILFESL"
     ],
@@ -205,25 +205,25 @@
     "axis": "inflation",
     "label": "Headline CPI, 6m annualized (%)",
     "unit": "%",
-    "value": 3.073,
-    "gap": 0.673,
+    "value": 1.936,
+    "gap": -0.464,
     "weight": 0.5,
-    "observation_date": "2026-10-01",
+    "observation_date": "2026-11-01",
     "series": [
      "CPIAUCSL"
     ],
     "note": "Includes energy (volatile, so 6m window and half weight); gap = value - 2.4%.",
-    "supports": "above_target"
+    "supports": "below_target"
    },
    {
     "id": "be10",
     "axis": "inflation",
     "label": "10y breakeven inflation (%)",
     "unit": "%",
-    "value": 2.14,
-    "gap": -0.16,
+    "value": 2.12,
+    "gap": -0.18,
     "weight": 0.5,
-    "observation_date": "2026-12-07",
+    "observation_date": "2026-12-10",
     "series": [
      "T10YIE"
     ],
@@ -235,10 +235,10 @@
     "axis": "inflation",
     "label": "5y5y forward breakeven (%)",
     "unit": "%",
-    "value": 2.126,
-    "gap": -0.174,
+    "value": 2.112,
+    "gap": -0.188,
     "weight": 0.5,
-    "observation_date": "2026-12-07",
+    "observation_date": "2026-12-10",
     "series": [
      "T5YIFR"
     ],
@@ -262,31 +262,35 @@
    }
   ],
   "growth": {
-   "mean": 0.721,
-   "sd": 0.884
+   "mean": 0.473,
+   "sd": 1.066
   },
   "inflation": {
-   "mean": 0.992,
-   "sd": 0.658
+   "mean": 0.852,
+   "sd": 0.766
   },
   "plausible_quadrants": [
+   "goldilocks",
    "overheating",
-   "stagflation"
+   "stagflation",
+   "slowdown"
   ],
   "point": {
    "id": "data_model",
    "name": "Hard-data model (FRED)",
    "short": "Data",
-   "x": 0.721,
-   "sx": 0.884,
-   "y": 0.992,
-   "sy": 0.658,
-   "dx": 0.25,
-   "dy": 0.61,
+   "x": 0.473,
+   "sx": 1.066,
+   "y": 0.852,
+   "sy": 0.766,
+   "dx": 0.0,
+   "dy": 0.47,
    "quadrant": "overheating",
    "plausible_quadrants": [
+    "goldilocks",
     "overheating",
-    "stagflation"
+    "stagflation",
+    "slowdown"
    ]
   },
   "history": [
@@ -404,16 +408,16 @@
    },
    {
     "as_of": "2026-10-31",
-    "x": 0.772,
+    "x": 0.452,
     "y": 0.866,
-    "sx": 0.805,
+    "sx": 0.919,
     "sy": 0.493
    },
    {
     "as_of": "2026-11-30",
-    "x": 0.856,
+    "x": 0.537,
     "y": 0.991,
-    "sx": 0.745,
+    "sx": 0.897,
     "sy": 0.66
    }
   ],
@@ -461,7 +465,7 @@
    "scoring_rationale": "Qualitative growth ('holds relatively steady', watching AI buildout-to-adoption transition from Nov 9/16 Forum) -> +0.3 with sd 0.8. Headline inflation cooling from ~3% while services stay sticky -> +0.6 (sd 0.65).",
    "found_recent": true,
    "method": "manual:web-search-refresh-2026-11-25",
-   "age_days": 15,
+   "age_days": 18,
    "stale": false,
    "weight": 0.8,
    "quadrant": "overheating",
@@ -514,7 +518,7 @@
    "scoring_rationale": "Explicit point forecasts: 2027 GDP 2.4% - 2.0% trend = +0.4 (sd 0.35); core PCE path 3.2% -> 2.4% averages ~2.8% over next 12m -> +0.8 (sd 0.35).",
    "found_recent": true,
    "method": "manual:web-search-refresh-2026-11-25",
-   "age_days": 15,
+   "age_days": 18,
    "stale": false,
    "weight": 1.0,
    "quadrant": "overheating",
@@ -562,7 +566,7 @@
    "scoring_rationale": "Headline PCE path 3.7% -> 2.3% averages ~3.0% (~2.8% core-PCE equivalent as energy fades) -> +0.8 (sd 0.45). Growth at 3.4% today tempered by equity/tech drawdown and AI capex risks -> +0.4 (sd 0.65).",
    "found_recent": true,
    "method": "manual:web-search-refresh-2026-11-25",
-   "age_days": 15,
+   "age_days": 18,
    "stale": false,
    "weight": 0.8,
    "quadrant": "overheating",
@@ -616,7 +620,7 @@
    "scoring_rationale": "2027 GDP 2.3% -> +0.3 (sd widened to 0.55 for explicit AI hard-landing tail risk). Core PCE staying above target at 2.6% by YE-2027 implies ~2.9% average over next 12m -> +0.9. Quantitative metrics via press coverage of Nov 24 BofA Global Research report alongside Nov 23 CIO weekly.",
    "found_recent": true,
    "method": "manual:web-search-refresh-2026-11-25",
-   "age_days": 14,
+   "age_days": 17,
    "stale": false,
    "weight": 0.8,
    "quadrant": "overheating",
@@ -669,7 +673,7 @@
    "scoring_rationale": "2027 GDP ~3.0% blended with near-term transition -> +0.75 (sd 0.55 for AI diffusion timing risk). Core PCE 3.2% -> 2.5% by mid-2027 averages ~2.8% over next 12m -> +0.8.",
    "found_recent": true,
    "method": "manual:web-search-refresh-2026-11-25",
-   "age_days": 19,
+   "age_days": 22,
    "stale": false,
    "weight": 0.8,
    "quadrant": "overheating",
@@ -722,7 +726,7 @@
    "scoring_rationale": "Official FOMC SEP medians: next-4Q GDP ~2.4% -> +0.4 (sd 0.35); Core PCE path 3.4% (2026) -> 2.5% (2027) averages ~2.95% over the next 12m -> +0.95 (sd 0.35).",
    "found_recent": true,
    "method": "manual:web-search-refresh-2026-11-25",
-   "age_days": 20,
+   "age_days": 23,
    "stale": false,
    "weight": 1.0,
    "quadrant": "overheating",
@@ -765,7 +769,7 @@
    "scoring_rationale": "GDP range 2.1–2.3% midpoint 2.2% -> +0.2 (sd 0.5). Inflation sticky above 2% cooling toward mid-2% -> +0.8 (sd 0.5; CIB full table gated).",
    "found_recent": true,
    "method": "manual:web-search-refresh-2026-11-25",
-   "age_days": 20,
+   "age_days": 23,
    "stale": false,
    "weight": 0.8,
    "quadrant": "overheating",
@@ -813,7 +817,7 @@
    "scoring_rationale": "Explicit range 2.5–2.75% GDP midpoint ~2.6% -> +0.6 (sd 0.45). Core PCE 3.2% -> 2.6% averages ~2.85% over next 12m -> +0.85 (sd 0.35).",
    "found_recent": true,
    "method": "manual:web-search-refresh-2026-11-25",
-   "age_days": 22,
+   "age_days": 25,
    "stale": false,
    "weight": 1.0,
    "quadrant": "overheating",
@@ -851,7 +855,7 @@
    "scoring_rationale": "Qualitative commentary. Positive headline growth tempered by trade drag and labor cooling risk -> +0.25 (sd 0.75, includes stagflation tail). Sticky core inflation pressures -> +0.85 (sd 0.65).",
    "found_recent": true,
    "method": "manual:web-search-refresh-2026-11-25",
-   "age_days": 25,
+   "age_days": 28,
    "stale": false,
    "weight": 0.8,
    "quadrant": "overheating",
@@ -902,7 +906,7 @@
    "scoring_rationale": "Growth 2.5% - 2.0 trend = +0.5 (explicit). No core PCE number; 'normalizing' from ~3.1% core PCE implies ~2.7% average over 12m -> +0.7 with qualitative sd 0.6.",
    "found_recent": true,
    "method": "manual:web-search-refresh-2026-11-25",
-   "age_days": 33,
+   "age_days": 36,
    "stale": false,
    "weight": 0.8,
    "quadrant": "overheating",
@@ -970,7 +974,7 @@
    "scoring_rationale": "Next-4-quarter growth ~2.15% -> +0.15; core PCE averaging ~2.85% over the horizon -> +0.85. Point forecasts (sd 0.3) widened on growth for the 25% recession tail.",
    "found_recent": true,
    "method": "manual:web-search-refresh-2026-11-25",
-   "age_days": 36,
+   "age_days": 39,
    "stale": false,
    "weight": 1.0,
    "quadrant": "overheating",
@@ -1017,7 +1021,7 @@
    "scoring_rationale": "Qualitative. Resilient growth -> +0.4; 'moderating toward target' -> +0.6. sd widened (+0.2) because the piece stresses fat tails.",
    "found_recent": true,
    "method": "manual:web-search-refresh-2026-11-25",
-   "age_days": 63,
+   "age_days": 66,
    "stale": true,
    "weight": 0.28,
    "quadrant": "overheating",
@@ -1042,35 +1046,39 @@
    }
   },
   "model": {
-   "x": 0.721,
-   "sx": 0.884,
-   "y": 0.992,
-   "sy": 0.658,
+   "x": 0.473,
+   "sx": 1.066,
+   "y": 0.852,
+   "sy": 0.766,
    "plausible_quadrants": [
+    "goldilocks",
     "overheating",
-    "stagflation"
+    "stagflation",
+    "slowdown"
    ],
    "probabilities": {
-    "goldilocks": 0.0,
-    "overheating": 0.792,
-    "stagflation": 0.208,
-    "slowdown": 0.0
+    "goldilocks": 0.087,
+    "overheating": 0.584,
+    "stagflation": 0.286,
+    "slowdown": 0.043
    }
   },
   "blended": {
-   "x": 0.521,
-   "sx": 0.735,
-   "y": 0.881,
-   "sy": 0.571,
+   "x": 0.421,
+   "sx": 0.811,
+   "y": 0.825,
+   "sy": 0.616,
    "plausible_quadrants": [
+    "goldilocks",
     "overheating",
-    "stagflation"
+    "stagflation",
+    "slowdown"
    ],
    "probabilities": {
-    "goldilocks": 0.0,
-    "overheating": 0.843,
-    "stagflation": 0.157,
-    "slowdown": 0.0
+    "goldilocks": 0.036,
+    "overheating": 0.758,
+    "stagflation": 0.189,
+    "slowdown": 0.017
    }
   },
   "model_weight_share": 0.4
@@ -1152,17 +1160,17 @@
  "synthesis": {
   "headline": "Overheating / Reflation (87% house consensus) — implied 2.4% real GDP, 2.8% core PCE",
   "regime_call": "overheating",
-  "data_supports": "Hard data place the economy in Overheating / Reflation: growth gap +0.72pp (~2.72% GDP, ±0.88), inflation gap +0.99pp (~2.99% core PCE, ±0.66). 6 of 9 growth indicators are above trend and 1 below; 5 of 7 inflation indicators are above target and 0 below.",
-  "consensus_vs_data": "House consensus sits at growth +0.39pp / inflation +0.81pp versus hard data at +0.72 / +0.99 (houses sit 0.33pp below hard data on growth).",
+  "data_supports": "Hard data place the economy in Overheating / Reflation: growth gap +0.47pp (~2.47% GDP, ±1.07), inflation gap +0.85pp (~2.85% core PCE, ±0.77). 5 of 9 growth indicators are above trend and 2 below; 4 of 7 inflation indicators are above target and 1 below.",
+  "consensus_vs_data": "House consensus sits at growth +0.39pp / inflation +0.81pp versus hard data at +0.47 / +0.85 (houses sit 0.09pp below hard data on growth).",
   "divergences": [
    "Growth spread (fresh views): U.S. Bank (+0.15pp) vs Vanguard (+0.75pp).",
    "Inflation spread (fresh views): BlackRock Investment Institute (+0.60pp) vs Federal Reserve (FOMC / SEP) (+0.95pp).",
    "Downside growth / stagflation tail risk flagged by: BLK, BofA, SCHW, USB.",
-   "Realized vs expectations: core PCE/CPI run >+1.2pp above target, yet market breakevens remain anchored (10y breakeven inflation 2.14%, 5y5y forward breakeven 2.13%)."
+   "Realized vs expectations: core PCE/CPI run >+1.2pp above target, yet market breakevens remain anchored (10y breakeven inflation 2.12%, 5y5y forward breakeven 2.11%)."
   ],
   "watch_list": [
    "Stale views (>60d, down-weighted to 35%): PIMCO (2026-10-06).",
-   "Coolest hard-data readings: Nonfarm payrolls, 3m avg change (-0.55pp); 5y5y forward breakeven (-0.17pp)."
+   "Coolest hard-data readings: Nonfarm payrolls, 3m avg change (-0.55pp); Atlanta Fed GDPNow (-0.49pp)."
   ],
   "method": "template"
  }
